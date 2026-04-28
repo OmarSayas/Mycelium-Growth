@@ -1,0 +1,15 @@
+pillow
+opencv-python-headless==4.9.0.80
+hdbscan
+joblib
+scikit-learn==1.6.1
+psutil
+keras
+flask
+flask-cors
+gunicorn
+tensorflow
+numpy<2
+pocketbase
+requests
+pytest
