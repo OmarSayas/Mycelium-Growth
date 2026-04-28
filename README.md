@@ -116,4 +116,4 @@ PocketBase hosted at `mycelium-pb-g4c8fsf0bvetfacm.westeurope-01.azurewebsites.n
 
 ## CORS
 
-Backend allowlist hardcoded in `flask/app.py`: `https://OmarSayas.github.io`, `http://localhost:5173`. Add origins there if deploying elsewhere.
+Backend allowlist hardcoded in `flask/app.py`: `https://OmarSayas.github.io`, `http://localhost:5173`.
